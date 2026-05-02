@@ -27,7 +27,9 @@ The application allows users to select from five cutting-edge predictive models:
 Custom Physics-Informed Loss Function
 
 To prevent the deep learning models from hallucinating physically impossible atmospheric spikes (Exploding Gradients), the network relies on a custom loss function:
-Loss=HuberLoss(ytrue ,ypred)+0.5×max(0,∣Δypred∣− 0.2)
+
+                      Loss=HuberLoss(ytrue ,ypred)+0.5×max(0,∣Δypred∣− 0.2)   
+
 This function balances a gradient-safe Huber loss with a rigid penalty for sequence-to-sequence jumps exceeding 0.2 scaled units.
 
 
